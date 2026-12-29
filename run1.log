@@ -1,0 +1,312 @@
+=== RUN   TestVerify
+=== RUN   TestVerify/valid_allow_list_config_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_admins_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_managers_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_same_admin_and_enabled_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_same_admin_and_manager_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_manager_role_before_activation
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_enableds_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_same_manager_and_enabled_in_allowlist
+=== RUN   TestVerify/nil_member_allow_list_config_in_allowlist
+=== RUN   TestVerify/empty_member_allow_list_config_in_allowlist
+--- PASS: TestVerify (0.00s)
+    --- PASS: TestVerify/valid_allow_list_config_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_admins_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_managers_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_admin_and_enabled_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_admin_and_manager_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_manager_role_before_activation (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_enableds_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_manager_and_enabled_in_allowlist (0.00s)
+    --- PASS: TestVerify/nil_member_allow_list_config_in_allowlist (0.00s)
+    --- PASS: TestVerify/empty_member_allow_list_config_in_allowlist (0.00s)
+=== RUN   TestEqual
+=== RUN   TestEqual/allowlist_different_enabled
+=== RUN   TestEqual/allowlist_different_admin
+=== RUN   TestEqual/allowlist_same_config
+=== RUN   TestEqual/different_type
+=== RUN   TestEqual/different_timestamp
+=== RUN   TestEqual/same_config
+=== RUN   TestEqual/non-nil_config_and_nil_other
+=== RUN   TestEqual/allowlist_non-nil_config_and_nil_other
+=== RUN   TestEqual/allowlist_different_manager
+--- PASS: TestEqual (0.00s)
+    --- PASS: TestEqual/allowlist_different_enabled (0.00s)
+    --- PASS: TestEqual/allowlist_different_admin (0.00s)
+    --- PASS: TestEqual/allowlist_same_config (0.00s)
+    --- PASS: TestEqual/different_type (0.00s)
+    --- PASS: TestEqual/different_timestamp (0.00s)
+    --- PASS: TestEqual/same_config (0.00s)
+    --- PASS: TestEqual/non-nil_config_and_nil_other (0.00s)
+    --- PASS: TestEqual/allowlist_non-nil_config_and_nil_other (0.00s)
+    --- PASS: TestEqual/allowlist_different_manager (0.00s)
+=== RUN   TestTxAllowListRun
+=== RUN   TestTxAllowListRun/admin_set_admin
+=== RUN   TestTxAllowListRun/admin_set_enabled
+=== RUN   TestTxAllowListRun/admin_set_no_role
+=== RUN   TestTxAllowListRun/no_role_set_no_role
+=== RUN   TestTxAllowListRun/no_role_set_enabled
+=== RUN   TestTxAllowListRun/no_role_set_admin
+=== RUN   TestTxAllowListRun/enabled_set_no_role
+=== RUN   TestTxAllowListRun/enabled_set_enabled
+=== RUN   TestTxAllowListRun/enabled_set_admin
+=== RUN   TestTxAllowListRun/no_role_set_manager_pre_Durango
+=== RUN   TestTxAllowListRun/no_role_set_manager
+=== RUN   TestTxAllowListRun/enabled_role_set_manager_pre_Durango
+=== RUN   TestTxAllowListRun/enabled_set_manager
+=== RUN   TestTxAllowListRun/admin_set_manager_pre_Durango
+=== RUN   TestTxAllowListRun/admin_set_manager
+=== RUN   TestTxAllowListRun/manager_set_no_role_to_no_role
+=== RUN   TestTxAllowListRun/manager_set_no_role_to_enabled
+=== RUN   TestTxAllowListRun/manager_set_no_role_to_manager
+=== RUN   TestTxAllowListRun/manager_set_no_role_to_admin
+=== RUN   TestTxAllowListRun/manager_set_enabled_to_admin
+=== RUN   TestTxAllowListRun/manager_set_enabled_role_to_manager
+=== RUN   TestTxAllowListRun/manager_set_enabled_role_to_no_role
+=== RUN   TestTxAllowListRun/manager_set_admin_to_no_role
+=== RUN   TestTxAllowListRun/manager_set_admin_role_to_enabled
+=== RUN   TestTxAllowListRun/manager_set_admin_to_manager
+=== RUN   TestTxAllowListRun/manager_set_manager_to_no_role
+=== RUN   TestTxAllowListRun/admin_set_no_role_with_readOnly_enabled
+=== RUN   TestTxAllowListRun/admin_set_no_role_insufficient_gas
+=== RUN   TestTxAllowListRun/no_role_read_allow_list
+=== RUN   TestTxAllowListRun/admin_role_read_allow_list
+=== RUN   TestTxAllowListRun/admin_read_allow_list_with_readOnly_enabled
+=== RUN   TestTxAllowListRun/admin_read_allow_list_out_of_gas
+=== RUN   TestTxAllowListRun/initial_config_sets_admins
+=== RUN   TestTxAllowListRun/initial_config_sets_managers
+=== RUN   TestTxAllowListRun/initial_config_sets_enabled
+=== RUN   TestTxAllowListRun/admin_set_admin_pre_Durango
+=== RUN   TestTxAllowListRun/admin_set_enabled_pre_Durango
+=== RUN   TestTxAllowListRun/admin_set_no_role_pre_Durango
+--- PASS: TestTxAllowListRun (0.02s)
+    --- PASS: TestTxAllowListRun/admin_set_admin (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_set_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_set_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_set_admin (0.00s)
+    --- PASS: TestTxAllowListRun/enabled_set_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/enabled_set_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/enabled_set_admin (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_set_manager_pre_Durango (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_set_manager (0.00s)
+    --- PASS: TestTxAllowListRun/enabled_role_set_manager_pre_Durango (0.00s)
+    --- PASS: TestTxAllowListRun/enabled_set_manager (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_manager_pre_Durango (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_manager (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_no_role_to_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_no_role_to_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_no_role_to_manager (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_no_role_to_admin (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_enabled_to_admin (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_enabled_role_to_manager (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_enabled_role_to_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_admin_to_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_admin_role_to_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_admin_to_manager (0.00s)
+    --- PASS: TestTxAllowListRun/manager_set_manager_to_no_role (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_no_role_with_readOnly_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_no_role_insufficient_gas (0.00s)
+    --- PASS: TestTxAllowListRun/no_role_read_allow_list (0.00s)
+    --- PASS: TestTxAllowListRun/admin_role_read_allow_list (0.00s)
+    --- PASS: TestTxAllowListRun/admin_read_allow_list_with_readOnly_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/admin_read_allow_list_out_of_gas (0.00s)
+    --- PASS: TestTxAllowListRun/initial_config_sets_admins (0.00s)
+    --- PASS: TestTxAllowListRun/initial_config_sets_managers (0.00s)
+    --- PASS: TestTxAllowListRun/initial_config_sets_enabled (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_admin_pre_Durango (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_enabled_pre_Durango (0.00s)
+    --- PASS: TestTxAllowListRun/admin_set_no_role_pre_Durango (0.00s)
+=== RUN   TestTxAllowList
+=== RUN   TestTxAllowList/should_verify_sender_is_admin
+=== RUN   TestTxAllowList/should_verify_new_address_has_no_role
+=== RUN   TestTxAllowList/should_not_let_non-enabled_address_submit_txs
+=== RUN   TestTxAllowList/should_verify_contract_correctly_reports_admin_status
+=== RUN   TestTxAllowList/should_allow_admin_to_add_contract_as_admin_via_precompile
+=== RUN   TestTxAllowList/should_allow_admin_to_add_enabled_address_via_contract
+=== RUN   TestTxAllowList/should_not_allow_enabled_address_to_add_another_enabled
+=== RUN   TestTxAllowList/should_allow_admin_to_revoke_enabled
+=== RUN   TestTxAllowList/should_allow_manager_to_add_enabled
+=== RUN   TestTxAllowList/should_allow_manager_to_revoke_enabled
+=== RUN   TestTxAllowList/should_not_allow_manager_to_revoke_admin
+=== RUN   TestTxAllowList/should_not_allow_manager_to_grant_admin
+=== RUN   TestTxAllowList/should_not_allow_manager_to_grant_manager
+=== RUN   TestTxAllowList/should_not_allow_manager_to_revoke_manager
+--- PASS: TestTxAllowList (0.10s)
+    --- PASS: TestTxAllowList/should_verify_sender_is_admin (0.00s)
+    --- PASS: TestTxAllowList/should_verify_new_address_has_no_role (0.00s)
+    --- PASS: TestTxAllowList/should_not_let_non-enabled_address_submit_txs (0.00s)
+    --- PASS: TestTxAllowList/should_verify_contract_correctly_reports_admin_status (0.00s)
+    --- PASS: TestTxAllowList/should_allow_admin_to_add_contract_as_admin_via_precompile (0.01s)
+    --- PASS: TestTxAllowList/should_allow_admin_to_add_enabled_address_via_contract (0.01s)
+    --- PASS: TestTxAllowList/should_not_allow_enabled_address_to_add_another_enabled (0.01s)
+    --- PASS: TestTxAllowList/should_allow_admin_to_revoke_enabled (0.02s)
+    --- PASS: TestTxAllowList/should_allow_manager_to_add_enabled (0.01s)
+    --- PASS: TestTxAllowList/should_allow_manager_to_revoke_enabled (0.01s)
+    --- PASS: TestTxAllowList/should_not_allow_manager_to_revoke_admin (0.01s)
+    --- PASS: TestTxAllowList/should_not_allow_manager_to_grant_admin (0.01s)
+    --- PASS: TestTxAllowList/should_not_allow_manager_to_grant_manager (0.01s)
+    --- PASS: TestTxAllowList/should_not_allow_manager_to_revoke_manager (0.01s)
+=== RUN   TestIAllowList_Events
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_admin
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_manager
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_enabled
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_none
+--- PASS: TestIAllowList_Events (0.02s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_admin (0.01s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_manager (0.01s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_enabled (0.00s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_none (0.01s)
+PASS
+ok  	github.com/ava-labs/subnet-evm/precompile/contracts/txallowlist	0.362s
+=== RUN   TestVerify
+=== RUN   TestVerify/invalid_allow_list_config_with_same_admin_and_enabled_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_same_manager_and_enabled_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_admins_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_managers_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_same_admin_and_manager_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_manager_role_before_activation
+=== RUN   TestVerify/nil_member_allow_list_config_in_allowlist
+=== RUN   TestVerify/empty_member_allow_list_config_in_allowlist
+=== RUN   TestVerify/valid_allow_list_config_in_allowlist
+=== RUN   TestVerify/invalid_allow_list_config_with_duplicate_enableds_in_allowlist
+--- PASS: TestVerify (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_admin_and_enabled_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_manager_and_enabled_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_admins_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_managers_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_same_admin_and_manager_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_manager_role_before_activation (0.00s)
+    --- PASS: TestVerify/nil_member_allow_list_config_in_allowlist (0.00s)
+    --- PASS: TestVerify/empty_member_allow_list_config_in_allowlist (0.00s)
+    --- PASS: TestVerify/valid_allow_list_config_in_allowlist (0.00s)
+    --- PASS: TestVerify/invalid_allow_list_config_with_duplicate_enableds_in_allowlist (0.00s)
+=== RUN   TestEqual
+=== RUN   TestEqual/non-nil_config_and_nil_other
+=== RUN   TestEqual/same_config
+=== RUN   TestEqual/allowlist_non-nil_config_and_nil_other
+=== RUN   TestEqual/allowlist_different_admin
+=== RUN   TestEqual/allowlist_same_config
+=== RUN   TestEqual/different_type
+=== RUN   TestEqual/different_timestamp
+=== RUN   TestEqual/allowlist_different_manager
+=== RUN   TestEqual/allowlist_different_enabled
+--- PASS: TestEqual (0.00s)
+    --- PASS: TestEqual/non-nil_config_and_nil_other (0.00s)
+    --- PASS: TestEqual/same_config (0.00s)
+    --- PASS: TestEqual/allowlist_non-nil_config_and_nil_other (0.00s)
+    --- PASS: TestEqual/allowlist_different_admin (0.00s)
+    --- PASS: TestEqual/allowlist_same_config (0.00s)
+    --- PASS: TestEqual/different_type (0.00s)
+    --- PASS: TestEqual/different_timestamp (0.00s)
+    --- PASS: TestEqual/allowlist_different_manager (0.00s)
+    --- PASS: TestEqual/allowlist_different_enabled (0.00s)
+=== RUN   TestContractDeployerAllowListRun
+=== RUN   TestContractDeployerAllowListRun/admin_set_admin
+=== RUN   TestContractDeployerAllowListRun/admin_set_enabled
+=== RUN   TestContractDeployerAllowListRun/admin_set_no_role
+=== RUN   TestContractDeployerAllowListRun/no_role_set_no_role
+=== RUN   TestContractDeployerAllowListRun/no_role_set_enabled
+=== RUN   TestContractDeployerAllowListRun/no_role_set_admin
+=== RUN   TestContractDeployerAllowListRun/enabled_set_no_role
+=== RUN   TestContractDeployerAllowListRun/enabled_set_enabled
+=== RUN   TestContractDeployerAllowListRun/enabled_set_admin
+=== RUN   TestContractDeployerAllowListRun/no_role_set_manager_pre_Durango
+=== RUN   TestContractDeployerAllowListRun/no_role_set_manager
+=== RUN   TestContractDeployerAllowListRun/enabled_role_set_manager_pre_Durango
+=== RUN   TestContractDeployerAllowListRun/enabled_set_manager
+=== RUN   TestContractDeployerAllowListRun/admin_set_manager_pre_Durango
+=== RUN   TestContractDeployerAllowListRun/admin_set_manager
+=== RUN   TestContractDeployerAllowListRun/manager_set_no_role_to_no_role
+=== RUN   TestContractDeployerAllowListRun/manager_set_no_role_to_enabled
+=== RUN   TestContractDeployerAllowListRun/manager_set_no_role_to_manager
+=== RUN   TestContractDeployerAllowListRun/manager_set_no_role_to_admin
+=== RUN   TestContractDeployerAllowListRun/manager_set_enabled_to_admin
+=== RUN   TestContractDeployerAllowListRun/manager_set_enabled_role_to_manager
+=== RUN   TestContractDeployerAllowListRun/manager_set_enabled_role_to_no_role
+=== RUN   TestContractDeployerAllowListRun/manager_set_admin_to_no_role
+=== RUN   TestContractDeployerAllowListRun/manager_set_admin_role_to_enabled
+=== RUN   TestContractDeployerAllowListRun/manager_set_admin_to_manager
+=== RUN   TestContractDeployerAllowListRun/manager_set_manager_to_no_role
+=== RUN   TestContractDeployerAllowListRun/admin_set_no_role_with_readOnly_enabled
+=== RUN   TestContractDeployerAllowListRun/admin_set_no_role_insufficient_gas
+=== RUN   TestContractDeployerAllowListRun/no_role_read_allow_list
+=== RUN   TestContractDeployerAllowListRun/admin_role_read_allow_list
+=== RUN   TestContractDeployerAllowListRun/admin_read_allow_list_with_readOnly_enabled
+=== RUN   TestContractDeployerAllowListRun/admin_read_allow_list_out_of_gas
+=== RUN   TestContractDeployerAllowListRun/initial_config_sets_admins
+=== RUN   TestContractDeployerAllowListRun/initial_config_sets_managers
+=== RUN   TestContractDeployerAllowListRun/initial_config_sets_enabled
+=== RUN   TestContractDeployerAllowListRun/admin_set_admin_pre_Durango
+=== RUN   TestContractDeployerAllowListRun/admin_set_enabled_pre_Durango
+=== RUN   TestContractDeployerAllowListRun/admin_set_no_role_pre_Durango
+--- PASS: TestContractDeployerAllowListRun (0.03s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_admin (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_set_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_set_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_set_admin (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/enabled_set_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/enabled_set_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/enabled_set_admin (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_set_manager_pre_Durango (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_set_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/enabled_role_set_manager_pre_Durango (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/enabled_set_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_manager_pre_Durango (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_no_role_to_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_no_role_to_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_no_role_to_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_no_role_to_admin (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_enabled_to_admin (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_enabled_role_to_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_enabled_role_to_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_admin_to_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_admin_role_to_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_admin_to_manager (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/manager_set_manager_to_no_role (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_no_role_with_readOnly_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_no_role_insufficient_gas (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/no_role_read_allow_list (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_role_read_allow_list (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_read_allow_list_with_readOnly_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_read_allow_list_out_of_gas (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/initial_config_sets_admins (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/initial_config_sets_managers (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/initial_config_sets_enabled (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_admin_pre_Durango (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_enabled_pre_Durango (0.00s)
+    --- PASS: TestContractDeployerAllowListRun/admin_set_no_role_pre_Durango (0.00s)
+=== RUN   TestDeployerAllowList
+=== RUN   TestDeployerAllowList/should_verify_sender_is_admin
+=== RUN   TestDeployerAllowList/should_verify_new_address_has_no_role
+=== RUN   TestDeployerAllowList/should_verify_contract_correctly_reports_admin_status
+=== RUN   TestDeployerAllowList/should_not_let_address_with_no_role_deploy_contracts
+=== RUN   TestDeployerAllowList/should_allow_admin_to_add_contract_as_admin_via_precompile
+=== RUN   TestDeployerAllowList/should_allow_admin_to_add_deployer_via_contract
+=== RUN   TestDeployerAllowList/should_allow_enabled_address_to_deploy_contracts
+=== RUN   TestDeployerAllowList/should_allow_admin_to_revoke_deployer
+--- PASS: TestDeployerAllowList (0.06s)
+    --- PASS: TestDeployerAllowList/should_verify_sender_is_admin (0.00s)
+    --- PASS: TestDeployerAllowList/should_verify_new_address_has_no_role (0.01s)
+    --- PASS: TestDeployerAllowList/should_verify_contract_correctly_reports_admin_status (0.00s)
+    --- PASS: TestDeployerAllowList/should_not_let_address_with_no_role_deploy_contracts (0.00s)
+    --- PASS: TestDeployerAllowList/should_allow_admin_to_add_contract_as_admin_via_precompile (0.01s)
+    --- PASS: TestDeployerAllowList/should_allow_admin_to_add_deployer_via_contract (0.01s)
+    --- PASS: TestDeployerAllowList/should_allow_enabled_address_to_deploy_contracts (0.01s)
+    --- PASS: TestDeployerAllowList/should_allow_admin_to_revoke_deployer (0.01s)
+=== RUN   TestIAllowList_Events
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_admin
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_manager
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_enabled
+=== RUN   TestIAllowList_Events/should_emit_event_after_set_none
+--- PASS: TestIAllowList_Events (0.02s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_admin (0.00s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_manager (0.01s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_enabled (0.00s)
+    --- PASS: TestIAllowList_Events/should_emit_event_after_set_none (0.01s)
+PASS
+ok  	github.com/ava-labs/subnet-evm/precompile/contracts/deployerallowlist	0.242s
