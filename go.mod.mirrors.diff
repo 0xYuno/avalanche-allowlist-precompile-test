@@ -1,0 +1,196 @@
+diff --git a/go.mod b/go.mod
+index ac72073..56fb71f 100644
+--- a/go.mod
++++ b/go.mod
+@@ -55,7 +55,7 @@ require (
+ 	connectrpc.com/connect v1.18.1 // indirect
+ 	connectrpc.com/grpcreflect v1.3.0 // indirect
+ 	github.com/DataDog/zstd v1.5.2 // indirect
+-	github.com/Microsoft/go-winio v0.6.1 // indirect
++	github.com/Microsoft/go-winio v0.6.2 // indirect
+ 	github.com/StephenButtolph/canoto v0.17.3 // indirect
+ 	github.com/ava-labs/avalanchego/graft/coreth v0.0.0-20251203215505-70148edc6eca // indirect
+ 	github.com/beorn7/perks v1.0.1 // indirect
+@@ -154,7 +154,7 @@ require (
+ 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
+ 	github.com/sagikazarmark/locafero v0.9.0 // indirect
+ 	github.com/shirou/gopsutil v3.21.11+incompatible // indirect
+-	github.com/sirupsen/logrus v1.9.0 // indirect
++	github.com/sirupsen/logrus v1.9.3 // indirect
+ 	github.com/sourcegraph/conc v0.3.0 // indirect
+ 	github.com/spf13/afero v1.14.0 // indirect
+ 	github.com/status-im/keycard-go v0.2.0 // indirect
+@@ -205,3 +205,173 @@ tool (
+ 	github.com/ava-labs/libevm/rlp/rlpgen
+ 	github.com/onsi/ginkgo/v2/ginkgo
+ )
++
++replace connectrpc.com/connect => github.com/connectrpc/connect-go v1.18.1
++
++replace connectrpc.com/grpcreflect => github.com/connectrpc/grpcreflect-go v1.3.0
++
++replace github.com/tyler-smith/go-bip39 => github.com/cosmos/go-bip39 v1.0.0
++
++replace go.opentelemetry.io/auto/sdk => github.com/open-telemetry/opentelemetry-go-instrumentation/sdk v1.1.0
++
++replace go.opentelemetry.io/otel => github.com/open-telemetry/opentelemetry-go v1.37.0
++
++replace go.opentelemetry.io/otel/exporters/otlp/otlptrace => github.com/open-telemetry/opentelemetry-go/exporters/otlp/otlptrace v1.37.0
++
++replace go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc => github.com/open-telemetry/opentelemetry-go/exporters/otlp/otlptrace/otlptracegrpc v1.37.0
++
++replace go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp => github.com/open-telemetry/opentelemetry-go/exporters/otlp/otlptrace/otlptracehttp v1.22.0
++
++replace go.opentelemetry.io/otel/metric => github.com/open-telemetry/opentelemetry-go/metric v1.37.0
++
++replace go.opentelemetry.io/otel/sdk => github.com/open-telemetry/opentelemetry-go/sdk v1.37.0
++
++replace go.opentelemetry.io/otel/trace => github.com/open-telemetry/opentelemetry-go/trace v1.37.0
++
++replace go.opentelemetry.io/proto/otlp => github.com/open-telemetry/opentelemetry-proto-go/otlp v1.7.0
++
++replace go.uber.org/goleak => github.com/uber-go/goleak v1.3.0
++
++replace go.uber.org/mock => github.com/uber-go/mock v0.5.0
++
++replace go.uber.org/multierr => github.com/uber-go/multierr v1.11.0
++
++replace go.uber.org/zap => github.com/uber-go/zap v1.27.0
++
++replace golang.org/x/crypto => github.com/golang/crypto v0.45.0
++
++replace golang.org/x/exp => github.com/golang/exp v0.0.0-20241215155358-4a5509556b9e
++
++replace golang.org/x/mod => github.com/golang/mod v0.29.0
++
++replace golang.org/x/net => github.com/golang/net v0.47.0
++
++replace golang.org/x/oauth2 => github.com/golang/oauth2 v0.30.0
++
++replace golang.org/x/sync => github.com/golang/sync v0.18.0
++
++replace golang.org/x/sys => github.com/golang/sys v0.38.0
++
++replace golang.org/x/term => github.com/golang/term v0.37.0
++
++replace golang.org/x/text => github.com/golang/text v0.31.0
++
++replace golang.org/x/time => github.com/golang/time v0.12.0
++
++replace golang.org/x/tools => github.com/golang/tools v0.38.0
++
++replace gonum.org/v1/gonum => github.com/gonum/gonum v0.16.0
++
++replace google.golang.org/genproto/googleapis/api => github.com/googleapis/go-genproto/googleapis/api v0.0.0-20250707201910-8d1bb00bc6a7
++
++replace google.golang.org/genproto/googleapis/rpc => github.com/googleapis/go-genproto/googleapis/rpc v0.0.0-20250818200422-3122310a409c
++
++replace google.golang.org/grpc => github.com/grpc/grpc-go v1.75.0
++
++replace google.golang.org/protobuf => github.com/protocolbuffers/protobuf-go v1.36.8
++
++replace gopkg.in/inf.v0 => github.com/go-inf/inf v0.9.1
++
++replace gopkg.in/natefinch/lumberjack.v2 => /home/claude/work/mirrors/lumberjack
++
++replace gopkg.in/yaml.v2 => /home/claude/work/mirrors/yaml2
++
++replace gopkg.in/yaml.v3 => /home/claude/work/mirrors/yaml3
++
++replace k8s.io/api => github.com/kubernetes/api v0.29.0
++
++replace k8s.io/apimachinery => github.com/kubernetes/apimachinery v0.29.0
++
++replace k8s.io/client-go => github.com/kubernetes/client-go v0.29.0
++
++replace k8s.io/klog/v2 => github.com/kubernetes/klog/v2 v2.110.1
++
++replace k8s.io/kube-openapi => github.com/kubernetes/kube-openapi v0.0.0-20231010175941-2dd684a91f00
++
++replace k8s.io/utils => github.com/kubernetes/utils v0.0.0-20230726121419-3b25d923346b
++
++replace sigs.k8s.io/json => github.com/kubernetes-sigs/json v0.0.0-20221116044647-bc3834ca7abd
++
++replace sigs.k8s.io/structured-merge-diff/v4 => github.com/kubernetes-sigs/structured-merge-diff/v4 v4.4.1
++
++replace sigs.k8s.io/yaml => github.com/kubernetes-sigs/yaml v1.3.0
++
++replace google.golang.org/genproto => github.com/googleapis/go-genproto v0.0.0-20210624195500-8bfb893ecb84
++
++replace gopkg.in/check.v1 => github.com/go-check/check v0.0.0-20190902080502-41f04d3bba15
++
++replace golang.org/x/xerrors => github.com/golang/xerrors v0.0.0-20220517211312-f3a8303e98df
++
++replace cloud.google.com/go/compute/metadata => github.com/googleapis/google-cloud-go/compute/metadata v0.3.0
++
++replace golang.org/x/telemetry => github.com/golang/telemetry v0.0.0-20251008203120-078029d740a8
++
++replace gonum.org/v1/plot => github.com/gonum/plot v0.15.2
++
++replace codeberg.org/go-fonts/liberation => /home/claude/work/mirrors/stub_codeberg_org_go_fonts_liberation
++
++replace codeberg.org/go-latex/latex => /home/claude/work/mirrors/stub_codeberg_org_go_latex_latex
++
++replace codeberg.org/go-pdf/fpdf => /home/claude/work/mirrors/stub_codeberg_org_go_pdf_fpdf
++
++replace git.sr.ht/~sbinet/gg => /home/claude/work/mirrors/stub_git_sr_ht__sbinet_gg
++
++replace golang.org/x/image => github.com/golang/image v0.25.0
++
++replace rsc.io/pdf => /home/claude/work/mirrors/stub_rsc_io_pdf
++
++replace go.opentelemetry.io/contrib/detectors/gcp => /home/claude/work/mirrors/stub_go_opentelemetry_io_contrib_detectors_gcp
++
++replace go.opentelemetry.io/otel/sdk/metric => github.com/open-telemetry/opentelemetry-go/sdk/metric v1.37.0
++
++replace cel.dev/expr => /home/claude/work/mirrors/stub_cel_dev_expr
++
++replace gopkg.in/errgo.v2 => /home/claude/work/mirrors/errgo
++
++replace golang.org/x/lint => github.com/golang/lint v0.0.0-20210508222113-6edffad5e616
++
++replace codeberg.org/go-fonts/latin-modern => /home/claude/work/mirrors/stub_codeberg_org_go_fonts_latin_modern
++
++replace gioui.org => /home/claude/work/mirrors/stub_gioui_org
++
++replace gioui.org/x => /home/claude/work/mirrors/stub_gioui_org_x
++
++replace gioui.org/cpu => /home/claude/work/mirrors/stub_gioui_org_cpu
++
++replace gioui.org/shader => /home/claude/work/mirrors/stub_gioui_org_shader
++
++replace golang.org/x/exp/shiny => github.com/golang/exp/shiny v0.0.0-20241009180824-f66d83c29e7c
++
++replace honnef.co/go/tools => /home/claude/work/mirrors/stub_honnef_co_go_tools
++
++replace google.golang.org/grpc/examples => /home/claude/work/mirrors/stub_google_golang_org_grpc_examples
++
++replace gopkg.in/go-playground/assert.v1 => github.com/go-playground/assert v1.2.1
++
++replace gopkg.in/go-playground/validator.v8 => /home/claude/work/mirrors/stub_validator8
++
++replace gopkg.in/ini.v1 => github.com/go-ini/ini v1.51.1
++
++replace gopkg.in/fsnotify.v1 => github.com/fsnotify/fsnotify v1.4.7
++
++replace gopkg.in/tomb.v1 => github.com/go-tomb/tomb v0.0.0-20141024135613-dd632973f1e7
++
++replace dmitri.shuralyov.com/gpu/mtl => /home/claude/work/mirrors/stub_dmitri_shuralyov_com_gpu_mtl
++
++replace golang.org/x/mobile => github.com/golang/mobile v0.0.0-20231127183840-76ac6878050a
++
++replace cloud.google.com/go/storage => /home/claude/work/mirrors/stub_cloud_google_com_go_storage
++
++replace google.golang.org/api => /home/claude/work/mirrors/stub_google_golang_org_api
++
++replace gopkg.in/mgo.v2 => github.com/go-mgo/mgo v0.0.0-20180705113604-9856a29383ce
++
++replace cloud.google.com/go => github.com/googleapis/google-cloud-go v0.44.3
++
++replace cloud.google.com/go/bigquery => /home/claude/work/mirrors/stub_cloud_google_com_go_bigquery
++
++replace cloud.google.com/go/datastore => /home/claude/work/mirrors/stub_cloud_google_com_go_datastore
++
++replace go.opencensus.io => /home/claude/work/mirrors/stub_go_opencensus_io
++
++replace rsc.io/binaryregexp => /home/claude/work/mirrors/stub_rsc_io_binaryregexp
